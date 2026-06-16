@@ -26,6 +26,7 @@ const agentJsonLd = {
   name: "Christine Edwards",
   url: SITE_URL,
   image: `${SITE_URL}/headshots/christine-headshot.jpg`,
+  sameAs: ["https://www.instagram.com/christineclosesla/"],
   telephone: "+1-818-384-6890",
   email: "christine.edwards@theagencyre.com",
   areaServed: [
