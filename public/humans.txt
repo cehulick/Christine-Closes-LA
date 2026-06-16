@@ -1,0 +1,18 @@
+/* TEAM */
+
+Builder: Nick Takemori
+Site: https://ntakemori.com
+GitHub: @Nickatak
+Location: Los Angeles, CA, USA
+
+/* SITE */
+
+Last update: 2026/06/16
+Standards: HTML5, CSS3
+Components: Next.js 15 (App Router), React 19, Tailwind CSS v4, TypeScript
+
+/* NOTE */
+
+Brand, copy, and photography belong to Christine Edwards
+(REALTOR®, The Agency / UMRO Realty Corp, DRE #01973089).
+Implementation is mine.
