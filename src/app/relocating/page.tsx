@@ -45,10 +45,7 @@ const neighborhoods = [
 
 export default function Relocating() {
   return (
-    <div
-      className="min-h-screen bg-[#f5f7f9] text-[#1a1a1a]"
-      style={{ fontFamily: "'Inter', system-ui, sans-serif" }}
-    >
+    <div className="min-h-screen bg-[#f5f7f9] text-[#1a1a1a]">
       <Nav active="/relocating" />
 
       <main>

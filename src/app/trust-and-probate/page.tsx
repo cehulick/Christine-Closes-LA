@@ -17,10 +17,7 @@ const sacramento = Sacramento({ subsets: ["latin"], weight: "400" });
 
 export default function TrustAndProbate() {
   return (
-    <div
-      className="min-h-screen bg-[#f6f5f3] text-[#1a1a1a]"
-      style={{ fontFamily: "'Inter', system-ui, sans-serif" }}
-    >
+    <div className="min-h-screen bg-[#f6f5f3] text-[#1a1a1a]">
       <Nav active="/trust-and-probate" />
 
       <main>
@@ -94,10 +91,7 @@ export default function TrustAndProbate() {
             </ScrollReveal>
 
             <ScrollReveal delay={80}>
-              <h3
-                className="text-sm tracking-[0.2em] uppercase text-[#4a7089] font-medium pt-4"
-                style={{ fontFamily: "'Inter', system-ui, sans-serif" }}
-              >
+              <h3 className="text-sm tracking-[0.2em] uppercase text-[#4a7089] font-medium pt-4">
                 Pace
               </h3>
               <p className="mt-4">
@@ -111,10 +105,7 @@ export default function TrustAndProbate() {
             </ScrollReveal>
 
             <ScrollReveal delay={80}>
-              <h3
-                className="text-sm tracking-[0.2em] uppercase text-[#4a7089] font-medium pt-4"
-                style={{ fontFamily: "'Inter', system-ui, sans-serif" }}
-              >
+              <h3 className="text-sm tracking-[0.2em] uppercase text-[#4a7089] font-medium pt-4">
                 When it gets weird
               </h3>
               <p className="mt-4">
@@ -131,10 +122,7 @@ export default function TrustAndProbate() {
             </ScrollReveal>
 
             <ScrollReveal delay={80}>
-              <h3
-                className="text-sm tracking-[0.2em] uppercase text-[#4a7089] font-medium pt-4"
-                style={{ fontFamily: "'Inter', system-ui, sans-serif" }}
-              >
+              <h3 className="text-sm tracking-[0.2em] uppercase text-[#4a7089] font-medium pt-4">
                 After the sale
               </h3>
               <p className="mt-4">
@@ -158,17 +146,13 @@ export default function TrustAndProbate() {
             </ScrollReveal>
 
             <ScrollReveal delay={120}>
-              {/* Stock placeholder — replace with Christine's actual signature */}
               <div className="pt-10">
                 <p
                   className={`${sacramento.className} text-5xl md:text-6xl text-[#1a1a1a] leading-none`}
                 >
                   Christine
                 </p>
-                <p
-                  className="mt-3 text-[10px] tracking-[0.25em] uppercase text-[#4a5d6a] font-medium"
-                  style={{ fontFamily: "'Inter', system-ui, sans-serif" }}
-                >
+                <p className="mt-3 text-[10px] tracking-[0.25em] uppercase text-[#4a5d6a] font-medium">
                   Christine Edwards &middot; DRE #01973089
                 </p>
               </div>
