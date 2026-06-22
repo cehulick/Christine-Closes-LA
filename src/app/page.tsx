@@ -58,10 +58,7 @@ export default function Home() {
           <p className="text-[11px] tracking-[0.25em] uppercase text-[#4a7089] font-medium">
             San Gabriel Valley · Pasadena
           </p>
-          <h1
-            className="mt-6 text-[clamp(2.6rem,5.5vw,4.5rem)] leading-[1.02] tracking-[-0.03em]"
-            style={{ fontFamily: "'Georgia', serif" }}
-          >
+          <h1 className="mt-6 font-serif text-[clamp(2.6rem,5.5vw,4.5rem)] leading-[1.02] tracking-[-0.03em]">
             Fortune 500 caliber,
             <br />
             <span className="text-[#4a7089]">for your next chapter.</span>
@@ -97,10 +94,7 @@ export default function Home() {
               { value: "SGV + NELA", label: "Markets Served" },
             ].map((s) => (
               <div key={s.label}>
-                <p
-                  className="text-4xl md:text-5xl font-light"
-                  style={{ fontFamily: "'Georgia', serif" }}
-                >
+                <p className="font-serif text-4xl md:text-5xl">
                   {s.value}
                 </p>
                 <p className="mt-3 text-[10px] tracking-[0.2em] uppercase text-[#4a5d6a]">
@@ -130,10 +124,7 @@ export default function Home() {
                 <p className="text-[11px] tracking-[0.25em] uppercase text-[#4a7089] font-medium">
                   About Christine
                 </p>
-                <h2
-                  className="mt-4 text-[clamp(2rem,4vw,3rem)] leading-[1.08]"
-                  style={{ fontFamily: "'Georgia', serif" }}
-                >
+                <h2 className="mt-4 font-serif text-[clamp(2rem,4vw,3rem)] leading-[1.08]">
                   Built on relationships.
                 </h2>
                 <div className="mt-6 w-12 h-px bg-[#4a7089]" />
@@ -159,11 +150,8 @@ export default function Home() {
       <section className="bg-[#1a1a1a] py-24 md:py-32">
         <ScrollReveal>
           <div className="max-w-3xl mx-auto text-center px-5">
-            <div className="text-[#4a7089] text-6xl mb-6" style={{ fontFamily: "'Georgia', serif" }}>&ldquo;</div>
-            <p
-              className="text-2xl md:text-3xl font-light leading-[1.4] text-white/90 italic"
-              style={{ fontFamily: "'Georgia', serif" }}
-            >
+            <div className="font-serif text-[#4a7089] text-6xl mb-6">&ldquo;</div>
+            <p className="font-serif text-2xl md:text-3xl leading-[1.4] text-white/90 italic">
               Christine is smart and resourceful — I feel so lucky to have
               her on my side, guiding me through the real estate process. She
               is a true professional and extremely knowledgeable about the
@@ -186,10 +174,7 @@ export default function Home() {
             <p className="text-[11px] tracking-[0.25em] uppercase text-[#4a7089] font-medium">
               What I Do
             </p>
-            <h2
-              className="mt-3 text-[clamp(2rem,4vw,2.8rem)]"
-              style={{ fontFamily: "'Georgia', serif" }}
-            >
+            <h2 className="mt-3 font-serif text-[clamp(2rem,4vw,2.8rem)]">
               Three ways I can help.
             </h2>
           </ScrollReveal>
@@ -245,10 +230,7 @@ export default function Home() {
               <p className="text-[11px] tracking-[0.25em] uppercase text-[#4a7089] font-medium">
                 Portfolio
               </p>
-              <h2
-                className="mt-2 text-[clamp(2rem,4vw,2.8rem)]"
-                style={{ fontFamily: "'Georgia', serif" }}
-              >
+              <h2 className="mt-2 font-serif text-[clamp(2rem,4vw,2.8rem)]">
                 Featured Listings
               </h2>
             </div>
@@ -272,10 +254,7 @@ export default function Home() {
                       {p.area}
                     </p>
                     {p.name && (
-                      <h3
-                        className="mt-1 text-xl"
-                        style={{ fontFamily: "'Georgia', serif" }}
-                      >
+                      <h3 className="mt-1 font-serif text-xl">
                         {p.name}
                       </h3>
                     )}
@@ -295,10 +274,7 @@ export default function Home() {
       <section className="bg-[#4a7089] py-20 md:py-24">
         <ScrollReveal>
           <div className="max-w-6xl mx-auto px-5 text-center">
-            <h2
-              className="text-3xl md:text-4xl text-white"
-              style={{ fontFamily: "'Georgia', serif" }}
-            >
+            <h2 className="font-serif text-3xl md:text-4xl text-white">
               Let&rsquo;s grab a coffee and talk about your goals.
             </h2>
             <p className="mt-4 text-[#b0cdd8] text-lg max-w-md mx-auto">

@@ -28,8 +28,7 @@ export default function Nav({ active }: { active?: string }) {
         <div className="flex items-center justify-between px-5 md:px-10 py-4 max-w-7xl mx-auto">
           <a
             href="/"
-            className="text-[13px] tracking-[0.2em] uppercase font-normal text-[#1a1a1a]"
-            style={{ fontFamily: "'Georgia', serif" }}
+            className="font-serif text-[13px] tracking-[0.2em] uppercase font-normal text-[#1a1a1a]"
           >
             Christine Edwards
           </a>
@@ -113,12 +112,11 @@ export default function Nav({ active }: { active?: string }) {
               <a
                 key={link.href}
                 href={link.href}
-                className={`py-3 text-[clamp(1.6rem,5vw,2.2rem)] tracking-[-0.02em] transition-colors ${
+                className={`py-3 font-serif text-[clamp(1.6rem,5vw,2.2rem)] tracking-[-0.02em] transition-colors ${
                   active === link.href
                     ? "text-white"
                     : "text-white/60 hover:text-white/80"
                 }`}
-                style={{ fontFamily: "'Georgia', serif" }}
               >
                 {link.label}
               </a>

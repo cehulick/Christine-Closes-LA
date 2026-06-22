@@ -26,10 +26,7 @@ export default function ContactSheet() {
           <p className="text-sm text-[#5a6b78] tracking-wide uppercase text-center">
             Get in touch
           </p>
-          <h3
-            className="mt-2 text-2xl text-center text-[#1e2a33]"
-            style={{ fontFamily: "'Georgia', serif" }}
-          >
+          <h3 className="mt-2 font-serif text-2xl text-center text-[#1e2a33]">
             Let&apos;s talk about your goals.
           </h3>
           <div className="mt-6 flex flex-col gap-3">

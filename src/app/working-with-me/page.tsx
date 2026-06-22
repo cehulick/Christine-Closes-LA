@@ -75,10 +75,7 @@ export default function WorkingWithMe() {
           <p className="text-[11px] tracking-[0.3em] uppercase text-[#4a7089] font-medium">
             The Process
           </p>
-          <h1
-            className="mt-6 text-[clamp(3rem,6vw,5.5rem)] leading-[0.92] tracking-[-0.04em]"
-            style={{ fontFamily: "'Georgia', serif" }}
-          >
+          <h1 className="mt-6 font-serif text-[clamp(3rem,6vw,5.5rem)] leading-[0.92] tracking-[-0.04em]">
             Working
             <br />
             with me.
@@ -103,10 +100,7 @@ export default function WorkingWithMe() {
       <section className="bg-[#1a1a1a] py-20 md:py-28">
         <ScrollReveal>
           <div className="max-w-4xl mx-auto px-5 md:px-10 text-center">
-            <p
-              className="text-2xl md:text-3xl lg:text-4xl text-white/90 font-light leading-[1.5] italic"
-              style={{ fontFamily: "'Georgia', serif" }}
-            >
+            <p className="font-serif text-2xl md:text-3xl lg:text-4xl text-white/90 leading-[1.5] italic">
               I don&rsquo;t believe in one-size-fits-all real estate.
               <br className="hidden md:block" />
               I believe in understanding your situation deeply enough
@@ -156,10 +150,7 @@ export default function WorkingWithMe() {
                     >
                       {phase.title}
                     </h2>
-                    <h3
-                      className="mt-6 text-[clamp(1.8rem,3.5vw,2.8rem)] leading-[1.1] tracking-[-0.02em]"
-                      style={{ fontFamily: "'Georgia', serif" }}
-                    >
+                    <h3 className="mt-6 font-serif text-[clamp(1.8rem,3.5vw,2.8rem)] leading-[1.1] tracking-[-0.02em]">
                       {phase.headline}
                     </h3>
                     <div className="mt-6 w-10 h-px bg-[#4a7089]" />
@@ -182,10 +173,7 @@ export default function WorkingWithMe() {
               <p className="text-[11px] tracking-[0.3em] uppercase text-[#4a7089] font-medium">
                 Whether You&rsquo;re
               </p>
-              <h2
-                className="mt-4 text-[clamp(2rem,4vw,3rem)] text-white"
-                style={{ fontFamily: "'Georgia', serif" }}
-              >
+              <h2 className="mt-4 font-serif text-[clamp(2rem,4vw,3rem)] text-white">
                 Buying or selling — the commitment is the same.
               </h2>
             </div>
@@ -194,10 +182,7 @@ export default function WorkingWithMe() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
             <ScrollReveal delay={0}>
               <div className="border border-white/10 rounded-2xl p-10 md:p-12 h-full">
-                <span
-                  className="text-5xl text-[#4a7089] font-light"
-                  style={{ fontFamily: "'Georgia', serif" }}
-                >
+                <span className="font-serif text-5xl text-[#4a7089]">
                   Selling
                 </span>
                 <div className="mt-6 w-8 h-px bg-[#4a7089]" />
@@ -230,10 +215,7 @@ export default function WorkingWithMe() {
 
             <ScrollReveal delay={150}>
               <div className="border border-white/10 rounded-2xl p-10 md:p-12 h-full">
-                <span
-                  className="text-5xl text-[#4a7089] font-light"
-                  style={{ fontFamily: "'Georgia', serif" }}
-                >
+                <span className="font-serif text-5xl text-[#4a7089]">
                   Buying
                 </span>
                 <div className="mt-6 w-8 h-px bg-[#4a7089]" />
@@ -271,11 +253,8 @@ export default function WorkingWithMe() {
       <section className="py-24 md:py-32">
         <ScrollReveal>
           <div className="max-w-3xl mx-auto text-center px-5">
-            <div className="text-[#4a7089] text-6xl mb-6" style={{ fontFamily: "'Georgia', serif" }}>&ldquo;</div>
-            <p
-              className="text-2xl md:text-3xl font-light leading-[1.4] text-[#1a1a1a]/80 italic"
-              style={{ fontFamily: "'Georgia', serif" }}
-            >
+            <div className="font-serif text-[#4a7089] text-6xl mb-6">&ldquo;</div>
+            <p className="font-serif text-2xl md:text-3xl leading-[1.4] text-[#1a1a1a]/80 italic">
               Christine [Edwards] is an incredible realtor and a wonderful
               person. We were on a tight timeline to sell our house, and not
               only was she the first realtor to follow up with us and make a
@@ -296,10 +275,7 @@ export default function WorkingWithMe() {
       <section className="bg-[#4a7089] py-20 md:py-24">
         <ScrollReveal>
           <div className="max-w-6xl mx-auto px-5 text-center">
-            <h2
-              className="text-3xl md:text-4xl text-white"
-              style={{ fontFamily: "'Georgia', serif" }}
-            >
+            <h2 className="font-serif text-3xl md:text-4xl text-white">
               Let&rsquo;s talk about your next move.
             </h2>
             <p className="mt-4 text-[#b0cdd8] text-lg max-w-md mx-auto">

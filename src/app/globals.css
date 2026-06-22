@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+@theme {
+  --font-sans: var(--font-roboto), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-noto-serif), Georgia, "Times New Roman", serif;
+}
+
 /* Scroll reveal animations */
 .scroll-reveal {
   opacity: 0;

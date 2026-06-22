@@ -41,10 +41,7 @@ export default function TrustAndProbate() {
               <p className="text-[11px] tracking-[0.3em] uppercase text-[#4a7089] font-medium">
                 Trust & Probate Real Estate
               </p>
-              <h1
-                className="mt-8 text-[clamp(1.8rem,3.5vw,2.6rem)] leading-[1.25] tracking-[-0.02em] text-[#1a1a1a] font-light"
-                style={{ fontFamily: "'Georgia', serif" }}
-              >
+              <h1 className="mt-8 font-serif text-[clamp(1.8rem,3.5vw,2.6rem)] leading-[1.25] tracking-[-0.02em] text-[#1a1a1a]">
                 The home that came with the loss.
               </h1>
               <div className="mt-6 w-16 h-px bg-[#4a7089] mx-auto md:mx-0" />
@@ -78,10 +75,7 @@ export default function TrustAndProbate() {
             </p>
           </ScrollReveal>
 
-          <div
-            className="mt-12 space-y-10 text-[#1a1a1a]/85 text-lg leading-[1.7]"
-            style={{ fontFamily: "'Georgia', serif" }}
-          >
+          <div className="mt-12 font-serif space-y-10 text-[#1a1a1a]/85 text-lg leading-[1.7]">
             <ScrollReveal>
               <p>
                 If you&rsquo;re reading this, someone you love passed and
@@ -176,11 +170,8 @@ export default function TrustAndProbate() {
       <section className="bg-[#ece9e4] py-24 md:py-32">
         <ScrollReveal>
           <div className="max-w-3xl mx-auto text-center px-5">
-            <div className="text-[#4a7089] text-6xl mb-6" style={{ fontFamily: "'Georgia', serif" }}>&ldquo;</div>
-            <p
-              className="text-2xl md:text-3xl font-light leading-[1.4] text-[#1a1a1a]/80 italic"
-              style={{ fontFamily: "'Georgia', serif" }}
-            >
+            <div className="font-serif text-[#4a7089] text-6xl mb-6">&ldquo;</div>
+            <p className="font-serif text-2xl md:text-3xl leading-[1.4] text-[#1a1a1a]/80 italic">
               Christine was the perfect person to sell our family home of 65
               years. We were concerned with it being an &ldquo;as is&rdquo;
               trust sale, but she made the entire process easy. I was impressed
@@ -200,10 +191,7 @@ export default function TrustAndProbate() {
       <section className="bg-[#4a7089] py-20 md:py-24">
         <ScrollReveal>
           <div className="max-w-6xl mx-auto px-5 text-center">
-            <h2
-              className="text-3xl md:text-4xl text-white"
-              style={{ fontFamily: "'Georgia', serif" }}
-            >
+            <h2 className="font-serif text-3xl md:text-4xl text-white">
               You don&rsquo;t have to figure this out alone.
             </h2>
             <p className="mt-4 text-[#b0cdd8] text-lg max-w-lg mx-auto">
