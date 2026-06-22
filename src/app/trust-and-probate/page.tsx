@@ -23,7 +23,7 @@ export default function TrustAndProbate() {
       <main>
 
       {/* ───────────────────────── Hero ───────────────────────── */}
-      <header className="pt-[57px] flex items-center relative">
+      <header className="pt-[105px] flex items-center relative">
         <div className="max-w-6xl mx-auto px-5 md:px-10 py-16 md:py-24 w-full">
           <div className="grid md:grid-cols-[1.1fr_1fr] gap-10 md:gap-16 items-center">
             <div className="order-2 md:order-1">

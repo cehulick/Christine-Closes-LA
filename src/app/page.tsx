@@ -41,7 +41,7 @@ export default function Home() {
       <main>
 
       {/* ───────────────────────── Hero — split pane ───────────────────────── */}
-      <header className="min-h-screen pt-[57px] grid grid-cols-1 lg:grid-cols-2">
+      <header className="min-h-screen pt-[105px] grid grid-cols-1 lg:grid-cols-2">
         <div className="min-h-[55vh] lg:min-h-0 overflow-hidden relative">
           <Image
             src="/properties/estate-front-drive.jpg"

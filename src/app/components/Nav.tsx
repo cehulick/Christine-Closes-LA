@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 
 const links = [
   { href: "/", label: "Home" },
@@ -12,7 +13,6 @@ const links = [
 export default function Nav({ active }: { active?: string }) {
   const [open, setOpen] = useState(false);
 
-  // Lock body scroll when overlay is open
   useEffect(() => {
     if (open) {
       document.body.style.overflow = "hidden";
@@ -25,15 +25,27 @@ export default function Nav({ active }: { active?: string }) {
   return (
     <>
       <nav className="fixed top-0 left-0 right-0 z-40 bg-[#f5f7f9]/90 backdrop-blur-md border-b border-[#e0e5ea]">
-        <div className="flex items-center justify-between px-5 md:px-10 py-4 max-w-7xl mx-auto">
-          <a
-            href="/"
-            className="font-serif text-[13px] tracking-[0.2em] uppercase font-normal text-[#1a1a1a]"
-          >
-            Christine Edwards
-          </a>
+        <div className="flex items-center justify-between px-5 md:px-10 py-3 max-w-7xl mx-auto gap-4">
+          {/* Left cluster: hamburger (mobile) + wordmark */}
+          <div className="flex items-center gap-3 min-w-0">
+            <button
+              onClick={() => setOpen(true)}
+              className="md:hidden flex flex-col justify-center gap-[5px] w-8 h-8 shrink-0"
+              aria-label="Open menu"
+            >
+              <span className="block w-5 h-[1.5px] bg-[#1a1a1a]" />
+              <span className="block w-5 h-[1.5px] bg-[#1a1a1a]" />
+              <span className="block w-3.5 h-[1.5px] bg-[#1a1a1a]" />
+            </button>
+            <a
+              href="/"
+              className="font-serif text-[10px] md:text-[11px] tracking-[0.2em] uppercase font-normal text-[#1a1a1a] truncate"
+            >
+              Christine Edwards
+            </a>
+          </div>
 
-          {/* Desktop links */}
+          {/* Center: desktop nav links */}
           <div className="hidden md:flex items-center gap-6 text-[11px] tracking-[0.1em] uppercase text-[#4a5d6a]">
             {links.filter((l) => l.href !== "/").map((link) => (
               <a
@@ -56,16 +68,23 @@ export default function Nav({ active }: { active?: string }) {
             </a>
           </div>
 
-          {/* Hamburger button */}
-          <button
-            onClick={() => setOpen(true)}
-            className="md:hidden flex flex-col justify-center gap-[5px] w-8 h-8"
-            aria-label="Open menu"
+          {/* Right: The Agency logo, white-chip background */}
+          <a
+            href="https://www.theagencyre.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="The Agency"
+            className="shrink-0"
           >
-            <span className="block w-5 h-[1.5px] bg-[#1a1a1a]" />
-            <span className="block w-5 h-[1.5px] bg-[#1a1a1a]" />
-            <span className="block w-3.5 h-[1.5px] bg-[#1a1a1a]" />
-          </button>
+            <Image
+              src="/the-agency-logo.png"
+              alt="The Agency"
+              width={80}
+              height={80}
+              priority
+              className="block"
+            />
+          </a>
         </div>
       </nav>
 
@@ -77,13 +96,11 @@ export default function Nav({ active }: { active?: string }) {
             : "opacity-0 pointer-events-none"
         }`}
       >
-        {/* Background — also closes on tap */}
         <div
           className="absolute inset-0 bg-[#1a1a1a]"
           onClick={() => setOpen(false)}
         />
 
-        {/* Close button */}
         <button
           onClick={(e) => { e.stopPropagation(); setOpen(false); }}
           className="absolute top-5 right-5 w-10 h-10 flex items-center justify-center z-20"
@@ -105,7 +122,6 @@ export default function Nav({ active }: { active?: string }) {
           </svg>
         </button>
 
-        {/* Nav content — centered */}
         <div className="relative z-10 flex flex-col items-center justify-center h-full px-8">
           <div className="flex flex-col items-center gap-2">
             {links.map((link) => (
@@ -123,7 +139,6 @@ export default function Nav({ active }: { active?: string }) {
             ))}
           </div>
 
-          {/* Contact CTA */}
           <div className="mt-12">
             <a
               href="#contact"
@@ -134,7 +149,6 @@ export default function Nav({ active }: { active?: string }) {
             </a>
           </div>
 
-          {/* DRE footer */}
           <p className="absolute bottom-8 text-[11px] text-white/50 tracking-[0.15em] uppercase">
             DRE #01973089
           </p>

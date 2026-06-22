@@ -55,7 +55,7 @@ export default function WorkingWithMe() {
       <main>
 
       {/* ───────────────────────── Hero ───────────────────────── */}
-      <header className="min-h-screen pt-[57px] relative overflow-hidden grid grid-cols-1 lg:grid-cols-2">
+      <header className="min-h-screen pt-[105px] relative overflow-hidden grid grid-cols-1 lg:grid-cols-2">
         {/* Christine — full height */}
         <div className="min-h-[60vh] lg:min-h-0 relative overflow-hidden">
           <Image
