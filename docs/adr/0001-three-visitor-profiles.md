@@ -50,7 +50,7 @@ target.
 
 - Christine is at Berkshire Hathaway HomeServices California Properties
   (previously at The Agency). The site is her personal brand, not
-  a brokerage microsite. The shared Footer carries the agent disclaimer,
-  the brokerage name with its broker of record and DRE number, and her own
-  DRE number on every page. The brokerage logo sits in the nav; the
+  a brokerage microsite. The shared Footer carries the brokerage name, her
+  own DRE number, and the brokerage's fraud disclosure and confidentiality
+  notice on every page. The brokerage logo sits in the nav; the
   brokerage's color system and marketing templates are not used.

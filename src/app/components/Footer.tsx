@@ -28,24 +28,6 @@ export default function Footer({
         style={{ borderColor }}
       >
         <p>
-          Agent makes no representations, warranties, or guaranties as to the
-          accuracy of the information contained herein, including square
-          footage, lot size or other information concerning the condition,
-          suitability or features of the property. All material is intended
-          for informational purposes only and has been obtained from public
-          records, MLS, or other sources believed to be reliable, but not
-          verified. You should conduct a careful, independent investigation
-          of the information and property, and consult with appropriate
-          professionals, such as appraisers, architects, civil engineers,
-          etc. The material may be subject to errors, omissions, or changes
-          regarding price, condition, description of property, accuracy of
-          prior sale, or withdrawal without notice. If your property is
-          listed with a real estate broker, please disregard. Agent does not
-          intend to solicit the offerings of other real estate brokers.
-          Agent is happy to work with them and cooperate fully. Agent fully
-          supports the principles of the Equal Opportunity Act.
-        </p>
-        <p>
           <span className="block font-medium">FRAUD DISCLOSURE</span>
           Communicating through email is not secure or confidential;
           therefore, Berkshire Hathaway HomeServices California Properties
