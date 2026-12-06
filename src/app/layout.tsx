@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Roboto, Noto_Serif_Display } from "next/font/google";
-import { SITE_URL } from "./site";
+import { EMAIL, SITE_URL } from "./site";
 import "./globals.css";
 
 const roboto = Roboto({
@@ -44,7 +44,7 @@ const agentJsonLd = {
   image: `${SITE_URL}/headshots/christine-headshot.jpg`,
   sameAs: ["https://www.instagram.com/christineclosesla/"],
   telephone: "+1-818-384-6890",
-  email: "christine.edwards@theagencyre.com",
+  email: EMAIL,
   areaServed: [
     "San Gabriel Valley",
     "Pasadena",
@@ -52,7 +52,7 @@ const agentJsonLd = {
   ],
   memberOf: {
     "@type": "Organization",
-    name: "The Agency",
+    name: "Berkshire Hathaway HomeServices California Properties",
   },
   identifier: {
     "@type": "PropertyValue",

@@ -27,7 +27,7 @@ page rather than a standalone `/contact` route.
 
 - **No blog.** Christine will not maintain it. An empty or stale blog
   reads worse than no blog.
-- **No listings index or IDX/MLS feed.** The Agency handles active
+- **No listings index or IDX/MLS feed.** Her brokerage handles active
   listings on its own site; duplicating them invites rot and adds
   nothing.
 - **No standalone testimonials page.** Testimonials are surfaced

@@ -48,8 +48,9 @@ target.
 
 ## Notes
 
-- Christine is at The Agency (UMRO Realty Corp dba The Agency). The site
-  is her personal brand, not a brokerage microsite. Brokerage compliance
-  text (agent disclaimer + UMRO Realty Corp notice + DRE attribution) is
-  carried in the shared Footer on every page; The Agency's brand assets
-  (logo, color system, marketing templates) are not used.
+- Christine is at Berkshire Hathaway HomeServices California Properties
+  (previously at The Agency). The site is her personal brand, not
+  a brokerage microsite. The shared Footer carries the agent disclaimer,
+  the brokerage name with its broker of record and DRE number, and her own
+  DRE number on every page. The brokerage logo sits in the nav; the
+  brokerage's color system and marketing templates are not used.

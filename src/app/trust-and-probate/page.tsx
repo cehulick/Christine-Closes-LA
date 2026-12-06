@@ -5,6 +5,7 @@ import ScrollReveal from "../components/ScrollReveal";
 import ContactSheet from "../components/ContactSheet";
 import Nav from "../components/Nav";
 import Footer from "../components/Footer";
+import { EMAIL } from "../site";
 
 export const metadata: Metadata = {
   title: "Trust & Probate Real Estate",
@@ -221,10 +222,10 @@ export default function TrustAndProbate() {
             <p className="mt-8 text-sm text-[#b0cdd8]">
               Prefer email?{" "}
               <a
-                href="mailto:christine.edwards@theagencyre.com"
+                href={`mailto:${EMAIL}`}
                 className="text-white underline underline-offset-4 decoration-white/40 hover:decoration-white transition-colors"
               >
-                christine.edwards@theagencyre.com
+                {EMAIL}
               </a>
             </p>
           </div>

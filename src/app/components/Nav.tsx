@@ -68,18 +68,18 @@ export default function Nav({ active }: { active?: string }) {
             </a>
           </div>
 
-          {/* Right: The Agency logo, white-chip background */}
+          {/* Right: brokerage logo, stacked layout */}
           <a
-            href="https://www.theagencyre.com/"
+            href="https://www.bhhscalifornia.com/"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="The Agency"
+            aria-label="Berkshire Hathaway HomeServices California Properties"
             className="shrink-0"
           >
             <Image
-              src="/the-agency-logo.png"
-              alt="The Agency"
-              width={80}
+              src="/bhhs-california-properties-logo.svg"
+              alt="Berkshire Hathaway HomeServices California Properties"
+              width={101}
               height={80}
               priority
               className="block"

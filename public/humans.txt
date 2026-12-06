@@ -7,12 +7,13 @@ Location: Los Angeles, CA, USA
 
 /* SITE */
 
-Last update: 2026/06/16
+Last update: 2026/12/05
 Standards: HTML5, CSS3
 Components: Next.js 15 (App Router), React 19, Tailwind CSS v4, TypeScript
 
 /* NOTE */
 
 Brand, copy, and photography belong to Christine Edwards
-(REALTOR®, The Agency / UMRO Realty Corp, DRE #01973089).
+(REALTOR®, Berkshire Hathaway HomeServices California Properties,
+DRE #01973089).
 Implementation is mine.

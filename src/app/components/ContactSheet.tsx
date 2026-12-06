@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { EMAIL } from "../site";
 
 export default function ContactSheet() {
   const [open, setOpen] = useState(false);
@@ -49,7 +50,7 @@ export default function ContactSheet() {
               Text Christine
             </a>
             <a
-              href="mailto:christine.edwards@theagencyre.com"
+              href={`mailto:${EMAIL}`}
               className="flex items-center justify-center gap-3 w-full py-4 border border-[#d0d7dc] text-[#1e2a33] rounded-xl text-sm font-medium hover:border-[#4a7089] transition-colors"
             >
               <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>

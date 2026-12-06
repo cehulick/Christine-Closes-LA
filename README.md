@@ -1,7 +1,7 @@
 # christineclosesla.com
 
-Source for the personal-brand site of Christine Edwards, REALTOR® at The
-Agency (UMRO Realty Corp, DRE #01973089).
+Source for the personal-brand site of Christine Edwards, REALTOR® at
+Berkshire Hathaway HomeServices California Properties (DRE #01973089).
 
 ## Stack
 

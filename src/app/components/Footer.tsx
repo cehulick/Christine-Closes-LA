@@ -1,3 +1,5 @@
+import { EMAIL } from "../site";
+
 export default function Footer({
   borderColor = "#dbe1e6",
 }: {
@@ -9,12 +11,15 @@ export default function Footer({
         id="contact"
         className="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-[#5a6b78]"
       >
-        <span>Christine Edwards · The Agency · DRE #01973089</span>
+        <span className="text-center md:text-left">
+          Christine Edwards · Berkshire Hathaway HomeServices California
+          Properties · DRE #01973089
+        </span>
         <a
-          href="mailto:christine.edwards@theagencyre.com"
+          href={`mailto:${EMAIL}`}
           className="hover:text-[#1e2a33] transition-colors"
         >
-          christine.edwards@theagencyre.com
+          {EMAIL}
         </a>
         <span>Equal Housing Opportunity</span>
       </div>
@@ -41,14 +46,34 @@ export default function Footer({
           supports the principles of the Equal Opportunity Act.
         </p>
         <p>
-          ©2026 UMRO Realty Corp., dba The Agency. Registered service marks;
-          all rights reserved. The Agency fully supports the Equal Housing
-          Opportunity laws. The Agency, its affiliates, subsidiaries, and
-          franchisees have not reviewed, approved, nor verified the
-          information contained herein. All information and representations
-          are solely those of the Agent and not of The Agency. Agent is an
-          independent contractor, not an employee of The Agency, and they
-          act solely on their own behalf. CalDRE #01904054.
+          <span className="block font-medium">FRAUD DISCLOSURE</span>
+          Communicating through email is not secure or confidential;
+          therefore, Berkshire Hathaway HomeServices California Properties
+          will never send instructions to you regarding wire transferring of
+          funds or requests for confidential financial information such as
+          credit card numbers or bank account or routing numbers by email. If
+          you receive an email concerning any transaction involving Berkshire
+          Hathaway HomeServices California Properties that requests financial
+          or confidential information, do not respond to the email and
+          immediately contact{" "}
+          <a href="mailto:fraud@bhhscal.com" className="underline">
+            fraud@bhhscal.com
+          </a>
+          .
+        </p>
+        <p>
+          <span className="block font-medium">NOTICE OF CONFIDENTIALITY</span>
+          This email, and any attachments, are private and confidential; and
+          is the property of the sender. It is for the sole use of the
+          intended recipient identified above. It may contain information
+          that is confidential and prohibited from disclosure. If you are not
+          the intended recipient, be advised that you are legally prohibited
+          from retaining, using, copying, distributing, or otherwise
+          disclosing this information in any manner; and taking any action in
+          reliance on the contents of this email is strictly prohibited. If
+          you are not the intended recipient, please contact the sender by
+          reply email and delete all copies of this message and any
+          attachments.
         </p>
       </div>
     </footer>
