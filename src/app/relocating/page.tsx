@@ -52,7 +52,7 @@ export default function Relocating() {
       <main>
 
       {/* ───────────────────────── Hero — Split Pane ───────────────────────── */}
-      <header className="min-h-screen pt-[105px] relative overflow-hidden grid grid-cols-1 lg:grid-cols-2">
+      <header className="min-h-screen pt-[61px] relative overflow-hidden grid grid-cols-1 lg:grid-cols-2">
         <div className="min-h-[55vh] lg:min-h-0 overflow-hidden relative">
           <Image
             src="/properties/patio-garden-lounge.jpg"

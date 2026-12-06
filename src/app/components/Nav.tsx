@@ -25,12 +25,12 @@ export default function Nav({ active }: { active?: string }) {
   return (
     <>
       <nav className="fixed top-0 left-0 right-0 z-40 bg-[#f5f7f9]/90 backdrop-blur-md border-b border-[#e0e5ea]">
-        <div className="flex items-center justify-between px-5 md:px-10 py-3 max-w-7xl mx-auto gap-4">
+        <div className="flex items-center justify-between px-5 md:px-10 h-[60px] max-w-7xl mx-auto gap-4">
           {/* Left cluster: hamburger (mobile) + wordmark */}
-          <div className="flex items-center gap-3 min-w-0">
+          <div className="flex items-center gap-2 min-[360px]:gap-3 min-w-0">
             <button
               onClick={() => setOpen(true)}
-              className="md:hidden flex flex-col justify-center gap-[5px] w-8 h-8 shrink-0"
+              className="lg:hidden flex flex-col justify-center gap-[5px] w-8 h-8 shrink-0"
               aria-label="Open menu"
             >
               <span className="block w-5 h-[1.5px] bg-[#1a1a1a]" />
@@ -39,14 +39,14 @@ export default function Nav({ active }: { active?: string }) {
             </button>
             <a
               href="/"
-              className="font-serif text-[10px] md:text-[11px] tracking-[0.2em] uppercase font-normal text-[#1a1a1a] truncate"
+              className="font-serif text-[10px] min-[390px]:text-[11px] min-[412px]:text-[12px] md:text-[14px] tracking-[0.2em] uppercase font-normal text-[#1a1a1a] whitespace-nowrap"
             >
               Christine Edwards
             </a>
           </div>
 
           {/* Center: desktop nav links */}
-          <div className="hidden md:flex items-center gap-6 text-[11px] tracking-[0.1em] uppercase text-[#4a5d6a]">
+          <div className="hidden lg:flex items-center gap-6 text-[11px] tracking-[0.1em] uppercase text-[#4a5d6a]">
             {links.filter((l) => l.href !== "/").map((link) => (
               <a
                 key={link.href}
@@ -68,7 +68,7 @@ export default function Nav({ active }: { active?: string }) {
             </a>
           </div>
 
-          {/* Right: brokerage logo, stacked layout */}
+          {/* Right: brokerage logo */}
           <a
             href="https://www.bhhscalifornia.com/"
             target="_blank"
@@ -77,12 +77,12 @@ export default function Nav({ active }: { active?: string }) {
             className="shrink-0"
           >
             <Image
-              src="/bhhs-california-properties-logo.svg"
+              src="/bhhs-california-properties-primary.svg"
               alt="Berkshire Hathaway HomeServices California Properties"
-              width={101}
-              height={80}
+              width={187}
+              height={36}
               priority
-              className="block"
+              className="block h-[18px] min-[360px]:h-6 md:h-9 w-auto"
             />
           </a>
         </div>
@@ -90,7 +90,7 @@ export default function Nav({ active }: { active?: string }) {
 
       {/* ─── Full-screen mobile overlay ─── */}
       <div
-        className={`fixed inset-0 z-50 md:hidden transition-opacity duration-300 ${
+        className={`fixed inset-0 z-50 lg:hidden transition-opacity duration-300 ${
           open
             ? "opacity-100 pointer-events-auto"
             : "opacity-0 pointer-events-none"
